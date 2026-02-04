@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login — My Site</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <script defer src="/js/script.js"></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Login</h1>
+
+      <form id="loginForm" novalidate>
+        <label>
+          Email address
+          <input name="email" type="email" required aria-required="true" placeholder="you@example.com">
+        </label>
+
+        <label>
+          Password
+          <input name="password" type="password" required minlength="6" placeholder="Your password">
+        </label>
+
+        <label class="checkbox">
+          <input name="remember" type="checkbox">
+          Remember me
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="btn">Login</button>
+          
+        </div>
+
+        <p id="formMessage" class="hidden" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Home — My Site</title>
+		<link rel="stylesheet" href="/css/styles.css">
+	</head>
+	<body>
+		<main class="card wide">
+			<h1>Welcome</h1>
+			<p class="lead">Get started by signing in or creating a new account.</p>
+
+			<div class="actions">
+				<a href="{{url_for('login')}}" class="btn">Login</a>
+				<a href="{{url_for('registration')}}" class="btn secondary">Register</a>
+			</div>
+		</main>
+	</body>
+</html>
